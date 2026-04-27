@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import CometCursor from "./components/CometCursor";
 
 export const metadata: Metadata = {
-  title: "EOS — Web3 at the Speed of Experience",
-  description: "Powering seamless experiences and real-time connections.",
+  title: "Nehra — Build and Deploy Your Next Big Idea",
+  description:
+    "The most advanced and flexible platform for building and deploying high-performance websites.",
 };
 
 export default function RootLayout({
@@ -19,7 +21,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <CometCursor />
+        {children}
+      </body>
     </html>
   );
 }

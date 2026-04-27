@@ -3,6 +3,8 @@
 import React from "react";
 import { IconChevronDown } from "@tabler/icons-react";
 import WaitlistButton from "../components/WaitlistButton";
+import MagneticButton from "./MagneticButton";
+import NavLink from "./NavLink";
 
 const navLinks = [
   { label: "Get Started", href: "#" },
@@ -26,14 +28,7 @@ export default function Navbar() {
         {/* Nav Links — hidden on mobile */}
         <div className="hidden items-center gap-[30px] md:flex">
           {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              className="group flex items-center gap-[14px] text-[14px] font-medium text-white"
-            >
-              <span>{link.label}</span>
-              <IconChevronDown size={14} stroke={2} className="text-white" />
-            </a>
+            <NavLink key={link.label} label={link.label} />
           ))}
         </div>
       </div>

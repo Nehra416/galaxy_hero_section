@@ -3,6 +3,8 @@
 import React from "react";
 import WaitlistButton from "../components/WaitlistButton";
 import BadgePulse from "../components/BadgePulse";
+import MagneticButton from "../components/MagneticButton";
+import Particles from "../components/Particles";
 
 export default function Hero() {
   return (
@@ -23,6 +25,9 @@ export default function Hero() {
 
       {/* Black overlay at 50% opacity */}
       <div className="absolute inset-0 bg-black/50" />
+
+      {/* Floating Particles */}
+      <Particles />
 
       {/* Content */}
       <div className="relative z-10 flex h-full flex-col items-center px-6 pt-[280px] pb-[102px] max-md:pt-[200px]">
@@ -48,18 +53,20 @@ export default function Hero() {
               backgroundClip: "text",
             }}
           >
-            Web3 at the Speed of Experience
+            Turn your big idea into a stunning website
           </h1>
 
           {/* Subtitle */}
           <p className="max-w-[680px] text-center text-[15px] font-normal leading-relaxed text-white/70">
-            Powering seamless experiences and real-time connections, EOS is the
-            base for creators who move with purpose, leveraging resilience,
-            speed, and scale to shape the future.
+            This is a ultimate canvas for your digital vision. Build, launch,
+            and scale high-performance websites that captivate your audience
+            with a powerful, intuitive editor designed for modern creators.
           </p>
 
           {/* CTA Button */}
-          <WaitlistButton variant="light" />
+          <MagneticButton strength={0.35}>
+            <WaitlistButton variant="light" />
+          </MagneticButton>
         </div>
       </div>
     </section>

@@ -24,3 +24,14 @@ body {
     opacity: 0;
   }
 }
+
+* {
+  cursor: none !important;
+}
+
+/* Show default on inputs — UX reason */
+input,
+textarea,
+select {
+  cursor: text !important;
+}
